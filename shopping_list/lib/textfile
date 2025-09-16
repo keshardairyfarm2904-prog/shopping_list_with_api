@@ -1,0 +1,30 @@
+important concepts in flutter
+
+Theory concepts:
+0) Definitions of everything - Widget, Tree, Stateful, Stateless
+1) Flutter  Architecture
+2) Flutte Framework Architecture
+3) Flutter Engine
+4) Trees
+5) Lifecycle methods
+
+
+Coding Parts:
+0) Dart Core Coding Questions
+1) Designing Part - Widget and everything
+2) Form Input Data
+3) Passing and saving input Data
+4) Navigations
+5) Bottom Tabs
+6) Side Drawer
+7) List and ListView
+8) GridView
+9) Api calls- using http package as well as Dio package.
+
+
+
+
+
+
+
+
